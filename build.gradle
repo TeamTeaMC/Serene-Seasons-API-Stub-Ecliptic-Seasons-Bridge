@@ -118,7 +118,7 @@ dependencies {
     implementation "curse.maven:ecliptic-seasons-1118306:8936973"
 //    compileOnly "curse.maven:ecliptic-seasons-fabricated-1514738:8901806"
 
-    compileOnly "curse.maven:serene-seasons-291874:8938722"
+    compileOnly "curse.maven:serene-seasons-291874:9881854"
 
 
     compileOnly "curse.maven:glitchcore-955399:8938271"

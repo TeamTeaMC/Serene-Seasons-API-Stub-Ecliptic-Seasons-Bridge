@@ -13,6 +13,8 @@ public class LayerCommonConfig {
             ModConfig.seasons.whitelistedDimensions.addAll(CommonConfig.Season.validDimensions.get());
             ModConfig.seasons.generateSnowAndIce = CommonConfig.Temperature.iceMelt.get()
                     && CommonConfig.Temperature.snowDown.get();
+            ModConfig.seasons.generateSnow = CommonConfig.Temperature.snowDown.get();
+            ModConfig.seasons.generateIce = CommonConfig.Temperature.iceMelt.get();
             ModConfig.seasons.subSeasonDuration = CommonConfig.Season.lastingDaysOfEachTerm.get() * 2;
             ModConfig.seasons.changeWeatherFrequency = CommonConfig.Weather.useSolarWeather.get();
             ModConfig.seasons.whitelistedDimensions.addAll(CommonConfig.Season.validDimensions.get());

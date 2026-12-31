@@ -20,7 +20,11 @@ import java.util.stream.Collectors;
 
 public class SeasonsConfig {
 
+    @Deprecated
     public boolean generateSnowAndIce = true;
+    // since 26.1.2.0.11
+    public boolean generateSnow = true;
+    public boolean generateIce = true;
     public boolean changeWeatherFrequency = true;
     public int dayDuration = 24000;
     public int subSeasonDuration = 8;

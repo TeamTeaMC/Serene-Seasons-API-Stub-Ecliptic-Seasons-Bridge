@@ -43,7 +43,7 @@ public class SeasonHooks {
     }
 
     public static boolean shouldFreezeWarmEnoughToRainHook(Biome biome, BlockPos pos, int seaLevel, LevelReader levelReader) {
-        return ModConfig.seasons.generateSnowAndIce && !warmEnoughToRainSeasonal(levelReader, pos, seaLevel);
+        return ModConfig.seasons.generateIce && !warmEnoughToRainSeasonal(levelReader, pos, seaLevel);
     }
 
     public static boolean isRainingAtHook(Level level, BlockPos position) {
@@ -54,7 +54,7 @@ public class SeasonHooks {
         if (getLevel(level) instanceof Level level1)
             return EclipticSeasonsApi.getInstance().getPrecipitationAt(level1, pos);
         if (!biome.hasPrecipitation()) return Precipitation.NONE;
-        return ModConfig.seasons.generateSnowAndIce && coldEnoughToSnowSeasonal(level, pos, seaLevel) ? Precipitation.SNOW : Precipitation.RAIN;
+        return ModConfig.seasons.generateSnow && coldEnoughToSnowSeasonal(level, pos, seaLevel) ? Precipitation.SNOW : Precipitation.RAIN;
     }
 
 
